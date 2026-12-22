@@ -1,6 +1,6 @@
 # Hi, I’m Jake
 
-I’m a web developer based in Staten Island, NY. I build and maintain websites and web apps for clients, from interactive portfolios to tools that support day-to-day operations. I’m currently freelancing and looking for a full-time web development role.
+I’m a web developer based in Staten Island, NY. I build and maintain websites and web apps for clients through my studio, [dcldev](https://github.com/dcl-development/dcldev). I’m also looking for a full-time web development role.
 
 ## Selected work
 
