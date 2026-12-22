@@ -1,19 +1,21 @@
-Hi, I'm Jake. I'm a web developer and IT systems admin in Staten Island, NY. I studied computer science at CUNY College of Staten Island (B.S., May 2026).
+# Hi, I’m Jake
 
-I build and maintain sites and small apps for clients, and I spent a year running Microsoft 365 and Google Workspace for clients at an MSP.
+I’m a web developer based in Staten Island, NY. I build and maintain websites and web apps for clients through my studio, [dcldev](https://github.com/dcl-development/dcldev). I’m also looking for a full-time web development role.
 
-Right now I'm freelancing, and I'm looking for a full-time developer or IT role.
+## Selected work
 
-**Stack:** TypeScript, JavaScript, React, Next.js, Three.js, Sanity, PostgreSQL, Tailwind, Stripe, Vercel. Also C#, Python and PowerShell.
+- **[Logiparty](https://github.com/jakedcl/logiparty)** — A multi-tenant web app for event logistics companies that uses PostgreSQL row-level security to keep each company’s data separate.
+- **[Metrotapes](https://github.com/dcl-development/metrotapes)** — A portfolio built in Three.js as an interactive subway station you can explore.
+- **[Drewdella](https://github.com/dcl-development/drewdella)** — An artist website styled like a Google search results page.
+- **[Bannquet](https://github.com/jakedcl/bannquet)** — A site for mountain weather and trip reports in the Northeast.
+- **[Compact Pickup](https://github.com/jakedcl/compactpickup)** — A VHS-styled catalog of compact pickup trucks.
 
-### Selected work
+## Technologies
 
-- [logiparty](https://github.com/jakedcl/logiparty): multi-tenant app for logistics companies that run events, with row-level security in Postgres
-- [metrotapes](https://github.com/dcl-development/metrotapes): a portfolio site built as a subway station you move through, in Three.js
-- [drewdella](https://github.com/dcl-development/drewdella): an artist site that looks like a Google results page
-- [bannquet](https://github.com/jakedcl/bannquet): mountain weather and trip reports for the Northeast
-- [compactpickup](https://github.com/jakedcl/compactpickup): a VHS-styled catalog of compact pickup trucks
+TypeScript, JavaScript, React, Next.js, Three.js, Tailwind CSS, Sanity, PostgreSQL, Stripe, and Vercel.
 
-### Contact
+I studied computer science at CUNY College of Staten Island (B.S., May 2026). My IT background includes a year administering Microsoft 365 and Google Workspace for clients at a managed service provider.
 
-[jakedcl.com](https://jakedcl.com) · [LinkedIn](https://www.linkedin.com/in/jakedcl)
+## Contact
+
+[Portfolio](https://jakedcl.com) · [LinkedIn](https://www.linkedin.com/in/jakedcl)
